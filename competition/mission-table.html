@@ -1,0 +1,28 @@
+<section class="inspect" id="replay">
+<div class="cap">Replay library &nbsp; / &nbsp; 72 matched pairs</div>
+<h3>Inspect the handoff</h3>
+<p>Choose a mission, then open either run. The two native simulators recorded measured sensor data. Grid replays show the proxy task.</p>
+<div class="filters"><label>Environment <select id="env"><option value="">All three</option><option value="grid">Grid</option><option value="gazebo">Gazebo</option><option value="isaac">Isaac Sim</option></select></label>
+<label>Outcome <select id="outcome"><option value="">All results</option><option value="gain">Only trained delivered</option><option value="loss">Only original delivered</option><option value="both">Both delivered</option><option value="neither">Neither delivered</option><option value="miss">Trained misses</option></select></label>
+<label>Gate <select id="gate"><option value="">Either</option><option>OPEN</option><option>CLOSED</option></select></label></div>
+<div class="summary" aria-live="polite" id="summary"></div>
+<div class="scroll library"><table><thead><tr><th>Mission</th><th>Dock / gate</th><th>Original</th><th>Trained</th></tr></thead><tbody id="cases"></tbody></table></div>
+<small>Each link shows the dispatched dock. ✓ means a recorded delivery. × means the mission failed.</small>
+</section>
+<script>
+const missions=__MISSION_DATA__;
+const el=id=>document.getElementById(id);
+function render(){
+ const mode=el('outcome').value;
+ const filtered=missions.filter(r=>{
+  const a=r.original.delivered,b=r.trained.delivered;
+  return (!el('env').value||el('env').value===r.engine)&&(!el('gate').value||el('gate').value===r.gate)&&(!mode||({both:a&&b,neither:!a&&!b,gain:b&&!a,loss:a&&!b,miss:!b})[mode]);
+ });
+ const count=k=>filtered.filter(r=>r[k].delivered).length;
+ el('summary').textContent=filtered.length+' missions   ·   Original '+count('original')+' delivered   ·   Trained '+count('trained')+' delivered';
+ const tr=(r,k)=>'<td><a target="_blank" rel="noopener" class="'+(r[k].delivered?'yes':'no')+'" href="'+r[k].file+'">'+(r[k].delivered?'✓ ':'× ')+r[k].dispatch+' ↗</a></td>';
+ el('cases').innerHTML=filtered.map(r=>'<tr><td>'+({grid:'Grid',gazebo:'Gazebo',isaac:'Isaac Sim'})[r.engine]+'<small>'+r.case_id.slice(9)+'</small></td><td>'+r.dock+'<small>'+r.gate+'</small></td>'+tr(r,'original')+tr(r,'trained')+'</tr>').join('')||'<tr><td colspan="4">No matching missions. Try another filter.</td></tr>';
+}
+for(const id of ['env','outcome','gate'])el(id).addEventListener('change',render);
+render();
+</script>

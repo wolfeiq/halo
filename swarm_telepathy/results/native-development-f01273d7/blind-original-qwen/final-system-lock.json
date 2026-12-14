@@ -1,0 +1,30 @@
+{
+  "model": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "base_files": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    },
+    "profile": "frozen",
+    "base_config_sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba",
+    "chat_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326"
+  },
+  "policy_sha256": "70627b44a260952c1b79fc103f1550686311747d5e412dbcd50cd65ff43f0fc5",
+  "adapter_by_role": {
+    "carrier": null,
+    "scout": null,
+    "explorer": null
+  },
+  "trained_policy_sha256": "4f9cc27344400f286fa2b6649e75aa1934c86feff67defef21f9764f9bb0e063",
+  "trained_system_lock_sha256": "cdabe820160588d071aa8927bf3ca33a43aea714e1c3ad2731b28abdac49510c",
+  "trained_blind_results_sha256": "4fd22d3cbb9c6ef5f0f45411dd7be121736a429729984ef3263eb4dbe39d129a",
+  "policy_sources": {
+    "serve.py": "d29203b6d4e44f279c1be30201d6f8ed5014ba59146dd25ae49a06aae6e81508",
+    "grid-policy-identity.json": "a3f0a89527c189fdea5ba464b598b599edbc6d329f534d3fdb47589cd97fdb74",
+    "regression-turns.json": "2bc0017fd9568589cf6072f63531a930a5dd4cc758610a8884ccc535927182b0"
+  },
+  "controller_sha256": "635fd25ae896de4036c7a33c160a9544070338ded967eda7c8069dec05ba273b",
+  "scoring_sha256": "539692c2884222f5764af1003c0c93ef14d8b56fee9c87879bf86b2149a7d260"
+}

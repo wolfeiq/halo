@@ -1,0 +1,22 @@
+{
+  "adapter_sha256": "b1135bf7a43295011576848b482f0c855f3a40060010b6d7736bd699188aa86b",
+  "arm": "C-s3",
+  "collection_sha256": "5634f85a18e91b871fe523d3b854f3691169970c7179f726623cbf95effb2bbd",
+  "epochs": 1.0,
+  "exposures_sha256": "e69f061e13b4e0079605cd2a327ebf3c64ce7b196e086d2b8fd80f4edfc8b9e0",
+  "files": {
+    "README.md": "a55e0111414b5cb3b453b280dad3c66a458178fc31e2a9ab60e9d724fe62bc9a",
+    "adapter_config.json": "f2d5977ccc55740ac9a1be26b25fd65ece3481521ac88b92ee62152402bf0eff",
+    "adapter_model.safetensors": "b1135bf7a43295011576848b482f0c855f3a40060010b6d7736bd699188aa86b",
+    "chat_template.jinja": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "optimizer.pt": "2c2bf23e0609d436ea6c0bea41db01787108f628d6e79151605dba8325c004c6",
+    "rng_state.pth": "713aa3c416239408cdd9f5497454e52008022286c238fe0a9b161396c3945f60",
+    "scheduler.pt": "d752dc1f375d877258982777ccb90f6aee2a2ad64875653b6504ebb292ff8944",
+    "tokenizer.json": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+    "tokenizer_config.json": "3d1614cb194c7710b666fb6ba7b4a8fecff340889ff8db4bf6592ca249fa299f",
+    "trainer_state.json": "d91da7c21b7ed3dc589679aa2a1f872b89a55efe2c15dccd90aaf840b40a3a62"
+  },
+  "global_step": 429,
+  "parent_adapter_sha256": "b301b467c7513c1939f78e5955538a759df29be56281c31f848d607c979da5ea",
+  "round": 1
+}

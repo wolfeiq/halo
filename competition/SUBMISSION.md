@@ -1,45 +1,30 @@
-# Submission
+# Swarm Telepathy
 
-<!-- One page at most. This file says in words what submission.yaml says in fields, so keep the two in step:
-update this file in the same commit as the manifest, and state no number here that the manifest does not hold. -->
+Team lead: @wolfeiq  
+Track: `ft-hf` · Model: `Qwen/Qwen3-4B-Instruct-2507`  
+Branch of the public fork that holds the final code: `codex/swarm-telepathy-gates1-3`  
+Best-use selections: `openrouter`, `lovable`, `white-circle`, `modal`
 
-## Track
+## What changed
 
-- Track: <!-- for example opt-gemma or ft-gpt-oss -->
-- Model: <!-- its Hub ID, for example openai/gpt-oss-20b: the same value as extra.model in submission.yaml -->
-- Category (optimization tracks): <!-- data-processing | tokenization | sft-step-time | async-rl | weight-sync | other -->
-- Reference row (optimization tracks): <!-- the row ID, the same value as extra.reference_row in submission.yaml -->
-- Best-use tracks: <!-- modal, baseten, nebius, openrouter, firecrawl, lovable, white-circle, or none -->
-- Team lead: <!-- @github-handle -->
-- Branch of the public fork that holds the final code: <!-- for example work -->
-
-## What changed and why
-
-<!-- Three to six sentences: what you changed, where in Halo, and why it is better. -->
+We trained a shared scout, explorer and carrier adapter with Halo supervised fine-tuning and DAgger. The scout communicates a bearing, the explorer selects a dock and the carrier ranks moves allowed by a fixed route controller. Both teams used identical prompts, routing and scoring.
 
 ## Result
 
-<!-- The headline number without and with your change, the unit, and the conditions that fix it: GPU type and
-count, model, sequence length, batch size, seed, repeats. Then one line per measured point, slowdowns included. -->
+Original Qwen delivered 19/72 held-out missions. The C-F0-s3 team delivered 70/72, a gain of 70.8 percentage points. Gazebo and Isaac Sim together recorded 13/48 versus 47/48. The grid uses a proxy. The native scorer requires physical pickup, authorized release and settlement by the deadline.
 
-## How to reproduce
+## Reproduction and limits
 
-```bash
-# the one command from run.command in submission.yaml
-```
+Run `python competition/verify_swarm.py` from the root to recompute the comparison from both result files. This audits recorded runs. The distinct environments do not constitute independent training repeats. The evaluation uses route assistance. The baseline ran after the trained evaluation. No real-world deployment was tested.
 
-<!-- GPUs it needs, the GPU type you measured on, and how many minutes it takes. -->
+[Writeup and diagram](WRITEUP.md) · [Lovable](https://amber-stillness-studio.lovable.app) · [144 replays](space/index.html)
 
 ## What it builds on
 
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
-
-## Limits
-
-<!-- Where it does not help, what it costs, what you did not test. -->
+[Qwen](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) and [White Circle Halo](https://github.com/whitecircle/halo).
 
 ## Acknowledgment
 
-<!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
+- Rules read and accepted by: @wolfeiq, 2026-12-05
 
-- Rules read and accepted by: <!-- @github-handle, YYYY-MM-DD -->
+[Adapter](https://huggingface.co/wolfeiq/swarm-telepathy-cf0s3) · [Data](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data) · [X post](https://x.com/the13olympian/status/2132383112630046743?s=46)

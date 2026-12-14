@@ -1,0 +1,20 @@
+<figure class="scheme" aria-label="Training and execution diagram">
+<div class="cap">01 &nbsp; / &nbsp; Training</div>
+<div class="train"><div><b>Qwen3 · 4B</b><small>Original model</small></div><i>→</i><div><b>Halo SFT</b><small>Balanced roles</small></div><i>→</i><div><b>DAgger</b><small>Recovery examples</small></div></div>
+<div class="down">↓</div>
+<div class="shared">One frozen adapter &nbsp; · &nbsp; C-F0-s3</div>
+<div class="fan"></div>
+<div class="cap">02 &nbsp; / &nbsp; Three role-local views</div>
+<div class="roles">
+<div><svg viewBox="0 0 60 40"><path d="M22 18L9 8M38 18L51 8M21 25L9 31M39 25L51 31M2 7H17M43 7H58M2 32H17M43 32H58"/><rect x="20" y="13" width="20" height="16" rx="6"/><circle cx="30" cy="21" r="3"/></svg><b>Scout</b><small>Read the beacon</small></div>
+<span>bearing<br>→</span>
+<div><svg viewBox="0 0 60 40"><rect x="10" y="21" width="40" height="10" rx="4"/><path d="M19 21V13H34V21M34 14L43 10M45 5Q51 10 45 15M50 2Q59 10 50 18"/><circle cx="17" cy="33" r="4"/><circle cx="43" cy="33" r="4"/></svg><b>Explorer</b><small>Choose the dock</small></div>
+<span>dispatch<br>→</span>
+<div><svg viewBox="0 0 60 40"><path d="M4 27H55L51 32H9ZM13 27V5H31M13 11H31M31 5V13M25 14H40V26H25Z"/><circle cx="16" cy="35" r="3"/><circle cx="44" cy="35" r="3"/></svg><b>Carrier</b><small>Rank allowed moves</small></div>
+</div>
+<div class="feedback">↳ &nbsp; Map and gate observations update the fixed route controller each turn &nbsp; ↺</div>
+<div class="down">↓</div>
+<div class="cap">03 &nbsp; / &nbsp; Independent scoring</div>
+<div class="scoreline"><div><b>Grid</b><small>Authorized docking proxy</small></div><div><b>Gazebo + Isaac Sim</b><small>Lift → release → settlement</small></div></div>
+<figcaption>Only the scorer knows the authorized destination. The controller routes toward the dock the explorer actually sent.</figcaption>
+</figure>

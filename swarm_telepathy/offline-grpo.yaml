@@ -1,0 +1,51 @@
+model_name_or_path: Qwen/Qwen3-4B-Instruct-2507
+model_revision: "cdbee75f17c01a7cc42f958dc650907174af0554"
+chat_template: ./swarm_telepathy/qwen3-4b-dispatch.jinja
+force_chat_template: true
+attn_implementation: sdpa
+dtype: bfloat16
+bf16: true
+
+dataset:
+  - ./data/swarm_telepathy/train.jsonl
+test_size: 0.05
+dataset_num_proc: 1
+generate_eval_examples: false
+seed: 1559
+data_seed: 1559
+
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+advantage_method: z_norm
+policy_gradient_formulation: reinforce
+loss_type: dapo
+kl_beta: 0.02
+# The pinned 4B model assigned -11.83 log probability to a sampled negative
+# completion in the Gate 0 smoke. Halo's -3 default clipped every token and
+# produced zero gradient, so retain a floor below that observed value.
+min_log_prob: -20.0
+max_prompt_length: 384
+max_completion_length: 32
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+learning_rate: 2.0e-5
+warmup_steps: 12
+max_steps: 120
+
+output_dir: ./checkpoints/swarm-telepathy-objective
+save_strategy: steps
+save_steps: 120
+save_total_limit: 1
+save_only_model: true
+eval_strategy: "no"
+logging_steps: 5
+logging_first_step: true
+report_to: none
+remove_unused_columns: false
+dataloader_num_workers: 0

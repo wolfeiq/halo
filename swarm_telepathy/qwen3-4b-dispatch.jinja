@@ -1,0 +1,10 @@
+{%- for message in messages %}
+    {{- '<|im_start|>' + message.role + '\n' }}
+    {{- message.content + '<|im_end|>' }}
+    {%- if message.role != 'assistant' or not loop.last %}
+        {{- '\n' }}
+    {%- endif %}
+{%- endfor %}
+{%- if messages[-1].role == 'user' %}
+    {{- '<|im_start|>assistant\n' }}
+{%- endif %}

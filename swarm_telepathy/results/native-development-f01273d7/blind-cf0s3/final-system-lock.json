@@ -1,0 +1,83 @@
+{
+  "study": "f01273d77dea2ee13f571ca97837cfdba2ef152a",
+  "state": "locked",
+  "basis": {
+    "gazebo": 12,
+    "isaac": 12
+  },
+  "minimum_per_engine": 11,
+  "scoring": "Learned-team mission with native pickup lift >0.15 m, verified joint removal at the authorized receiver before deadline, payload within 0.13 m horizontally, and verified settlement by the original deadline. Record release-only separately when different.",
+  "model": {
+    "adapters": {
+      "shared": {
+        "adapter_config.json": "f2d5977ccc55740ac9a1be26b25fd65ece3481521ac88b92ee62152402bf0eff",
+        "adapter_model.safetensors": "b1135bf7a43295011576848b482f0c855f3a40060010b6d7736bd699188aa86b"
+      }
+    },
+    "base_config_sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba",
+    "base_files": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    },
+    "chat_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "profile": "sft",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+  },
+  "policy_sha256": "4f9cc27344400f286fa2b6649e75aa1934c86feff67defef21f9764f9bb0e063",
+  "role_to_adapter": {
+    "carrier": "shared",
+    "scout": "shared",
+    "explorer": "shared"
+  },
+  "adapter_location": {
+    "volume": "swarm-telepathy-runs",
+    "path": "/private-carrier-nav-v4/C-s3/round-1/checkpoint"
+  },
+  "versions": {
+    "isaac": "4.5.0-rc.36+release.19112.f59b3005.gl",
+    "gazebo": "10.7.0"
+  },
+  "roster_sha256": "4fcb8d0dea32e9729ce4c434d211a3cafd4b4dc26a1c916ea83524585ddb0e92",
+  "sources": {
+    "candidate/gazebo/capture.py": "c605f18eed7cb371ef557390d74632e62cc7a205af8d3833ee109057395f12ea",
+    "candidate/gazebo/certify.py": "acaab60fc6c96320590a46fd5adcab045996261271d299e86d16d97c1d128774",
+    "candidate/gazebo/gazebo_release.py": "14e5dd22aa92561559b509237713c6cf92aa15efeec9cf0f8ff69fa41a0fb3a1",
+    "candidate/gazebo/geometry.py": "a081a25c2f673a52491116fa213d909fcb708118999e4e30db66f4ca3ed3eb64",
+    "candidate/gazebo/native_scan.py": "86c64b1c55889ce4f43923c9a3d936b01d2313f0d52063b9cca684f323fa588a",
+    "candidate/gazebo/navigation.py": "5fa2c08b6070fea64b790a72d1c52dfa9d43f526607f43f7c47f6b554a51015f",
+    "candidate/gazebo/run_native.py": "d411726a8c7f673673ddc80f0f8e4c6efab03c8b4399625f918b1c3bda9fe886",
+    "candidate/gazebo/viewer.template": "2c7888d5254d0c7522717c3afb2015fed3a9d7306596ebf239df66168ffdd480",
+    "candidate/gazebo/world_build.py": "61711b30d5981c8e3083cf6afb14d14cb4d055f9df973983bb10b2d534479c60",
+    "candidate/isaac/audit_native.py": "773d403deecb6cb711fe3023320f21a02c9f00cac598622d813373faf003053c",
+    "candidate/isaac/make_replay.py": "14fec95a51e325855956cc8718b915148823fa68a3eaba5f9c17a2a86fb914de",
+    "candidate/isaac/replay-template.html": "475703d18d3e7f375834b101e4909f1616aadef4bd966d8c3083b9ad2b24175a",
+    "candidate/isaac/run_native.py": "c3ce768ab8d1bb307eec42e84f00aca04b79dffe74a58534fd968d9719474888",
+    "candidate/isaac/source/geometry.py": "169e7d2ed26eccb3d8779db93053c754cf992748319dd3df1994974155cbc8ab",
+    "candidate/isaac/source/lidar.py": "14a976e7a8c97179a8f1a4bdf07d6c47869a99e676a34300b73b7273aef7104e",
+    "candidate/isaac/source/native_sensors.py": "5106c18b41b6e28035489c6560a3f1864e1b0bdb066d6e20f7bfb5f2a65b5ca2",
+    "candidate/isaac/source/navigation.py": "a972306607edc3fa25a49e4764af842d73921e2b432cdc8e9423907c303e3c05",
+    "candidate/isaac/source/physics.py": "28c73f4c41c9e7ca5b39463c4c797c4f60223482bf7e5065a1e17994d77c3ed0",
+    "candidate/isaac/source/policy.py": "23e9dd9101c5d4971a63521221e50c12f9f2932b66dd5844621086bfec0afc63",
+    "candidate/isaac/source/run_batch.py": "4f3c9c5be63bd78b25a37e6fd4fc919409bc62c86cc1bd5d235be82d916f63d7",
+    "candidate/isaac/verify_replay.cjs": "084e7492cf63ad9d29d42eff0d5b68a5ad8a2a5b3a6e86e35e78f51fc27a7550",
+    "candidate/native_carrier.py": "635fd25ae896de4036c7a33c160a9544070338ded967eda7c8069dec05ba273b",
+    "candidate/native_prompt.py": "73a6147bcdc19716ff730aaa6205dae37d8604804e37124e573635606e77999d",
+    "candidate/policy/grid-policy-identity.json": "18693dbe818be4c445d4306e1b2ba5b6de7618a1c1710c65f2251730ca288a71",
+    "candidate/verify_results.py": "507c13b3026502cec97d745c6d09ad84ed89049d4def1fee3eeaf8e03e3b9945",
+    "policy/grid-policy-identity.json": "18693dbe818be4c445d4306e1b2ba5b6de7618a1c1710c65f2251730ca288a71",
+    "policy/regression-turns.json": "22ff608fc7d718423f810982b080df9901d1e4cf827eaffc68381ab052458ad4",
+    "policy/runtime.json": "fa4a0a82402209d0de4607237aa4a8b89074ad45e689ff4d9500b3d62f6a01b3",
+    "policy/serve.py": "3e33d06e09ed251aca831ba2ef8c76aaa9995fb09f85a01927cd839f250ccff6",
+    "preregistration.json": "17305756d6260774f0b7ac030695922231490ba6e95edd9b6c528090425f7728",
+    "swarm_telepathy/delivery_data.py": "ce9b23ae26269e5ecc964fc19c4d0f850f9dc5f161e30fc888ed0a4fcbe56bd2",
+    "swarm_telepathy/delivery_env.py": "4fdc0fd0d34606d88bdf0a5fd7cde9f3e8f1cdf7ce2c4be857b767fa2f9ffed8",
+    "swarm_telepathy/delivery_evaluation.py": "539692c2884222f5764af1003c0c93ef14d8b56fee9c87879bf86b2149a7d260",
+    "swarm_telepathy/delivery_map.py": "e536a5a567a14d086fd00c950e3c32fdc132e534e48900c320eb293ecba76a61",
+    "swarm_telepathy/delivery_policy.py": "bb77430cc6c692ce6cc286c5c803c080e9a072e21eed26ab8e14793fc94aa312",
+    "swarm_telepathy/evaluate.py": "c129c60ccda4b4f485e11f2caff33c05da96772f538310e1c734006d1c20e9ef",
+    "swarm_telepathy/mission_data.py": "47ad4ad89a4aaf2f2d1ce455c68af7c391249d9bbcae45feb04801222e3bbf76"
+  },
+  "confirmation_results_sha256": "efe9cb5e0ed67feae1a0d92072f5f2aeec4ea67173c1083223173c5a8054f5b4"
+}

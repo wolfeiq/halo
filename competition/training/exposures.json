@@ -1,0 +1,29 @@
+{
+  "byte_identical_original_radio_rows": 512,
+  "classes": {
+    "carrier/E": 1580,
+    "carrier/N": 1431,
+    "carrier/S": 2033,
+    "carrier/W": 2139,
+    "explorer/AMBER": 815,
+    "explorer/COBALT": 815,
+    "explorer/IVORY": 815,
+    "explorer/JADE": 815,
+    "scout/EAST": 815,
+    "scout/NORTH": 815,
+    "scout/SOUTH": 815,
+    "scout/WEST": 815
+  },
+  "dagger_accepted_label_exposures_per_epoch": 3923,
+  "dagger_additional_disagreement_exposures": 875,
+  "dagger_disagreement_visits": 844,
+  "dagger_distinct_prompts": 2728,
+  "dagger_visited_rows": 2728,
+  "ordered_training_messages_sha256": "236cc68dc4d33d73e50d3ca60a8b06d7fb8bf630577925e7df8a90e6759296b8",
+  "original_exposures_per_epoch": 9780,
+  "original_exposures_per_role_action": 815,
+  "original_unique_rows": 3670,
+  "radio_messages_sha256": "60416d3ea857d4cfdae8333c2d7083c2de47f6fcaeacaa09346394f552ad9e6b",
+  "tie_handling": "one branch-token CE example per accepted label per visit, doubled on policy disagreement",
+  "total_exposures_per_epoch": 13703
+}

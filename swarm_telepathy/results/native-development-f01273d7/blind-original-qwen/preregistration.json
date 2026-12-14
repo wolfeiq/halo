@@ -1,0 +1,217 @@
+{
+  "versions": {
+    "isaac": "4.5.0-rc.36+release.19112.f59b3005.gl",
+    "gazebo": "10.7.0"
+  },
+  "engine_groups": {
+    "gazebo": [
+      "gazebo-1",
+      "gazebo-2",
+      "gazebo-3",
+      "gazebo-4",
+      "gazebo-5",
+      "gazebo-6"
+    ],
+    "isaac": [
+      "isaac-1",
+      "isaac-2",
+      "isaac-3",
+      "isaac-4",
+      "isaac-5",
+      "isaac-6"
+    ]
+  },
+  "groups": {
+    "gazebo-1": {
+      "sha256": "36ad10520bfd94b8f3c5b192f3eac21c13e0ce81f711d399639eb9464ddd803f",
+      "ids": [
+        "delivery-741627110",
+        "delivery-741627111",
+        "delivery-741627112",
+        "delivery-741627113"
+      ]
+    },
+    "gazebo-2": {
+      "sha256": "b313cae8c1c020e92eedb35b000b6a0eb463a188d9fe78e93985ee2f5d307646",
+      "ids": [
+        "delivery-741627114",
+        "delivery-741627115",
+        "delivery-741627116",
+        "delivery-741627117"
+      ]
+    },
+    "gazebo-3": {
+      "sha256": "361fe6778988651cc290109f68591c5ac459378cd8f74842e025901fe14eb5c1",
+      "ids": [
+        "delivery-741627118",
+        "delivery-741627119",
+        "delivery-741627120",
+        "delivery-741627121"
+      ]
+    },
+    "gazebo-4": {
+      "sha256": "3450c22de85c437e17f69f627a5f7056094b870895a1f1336814beeb102c58b5",
+      "ids": [
+        "delivery-741627122",
+        "delivery-741627123",
+        "delivery-741627124",
+        "delivery-741627125"
+      ]
+    },
+    "gazebo-5": {
+      "sha256": "376880c2a6a7bed2f0ca929607a08e823e338ef4c642817c6b3cb1b38fa76af9",
+      "ids": [
+        "delivery-741627126",
+        "delivery-741627127",
+        "delivery-741627128",
+        "delivery-741627129"
+      ]
+    },
+    "gazebo-6": {
+      "sha256": "83c549d8a8479bf85e31ffce37aed6843448e3aab76ea64b0bacda86e37782ae",
+      "ids": [
+        "delivery-741627130",
+        "delivery-741627131",
+        "delivery-741627132",
+        "delivery-741627133"
+      ]
+    },
+    "isaac-1": {
+      "sha256": "66b0b3f12460cb0f4540c0220f3f9ce02734083b73c80999479d488d003e5b34",
+      "ids": [
+        "delivery-931138334",
+        "delivery-931138335",
+        "delivery-931138336",
+        "delivery-931138337"
+      ]
+    },
+    "isaac-2": {
+      "sha256": "3ee34f5b45cf6b87c75698d2f983bbef317e432b75e34fadd0f59792556dd765",
+      "ids": [
+        "delivery-931138338",
+        "delivery-931138339",
+        "delivery-931138340",
+        "delivery-931138341"
+      ]
+    },
+    "isaac-3": {
+      "sha256": "8c1a7ab53891c00d2a948ccf9bf0f19807e5dc65d1eb7a917f64db2669aa27f9",
+      "ids": [
+        "delivery-931138342",
+        "delivery-931138343",
+        "delivery-931138344",
+        "delivery-931138345"
+      ]
+    },
+    "isaac-4": {
+      "sha256": "1847c4c103e4c1d5d928054239b83192393adf47d8a7ca9c7251764a188a4e14",
+      "ids": [
+        "delivery-931138346",
+        "delivery-931138347",
+        "delivery-931138348",
+        "delivery-931138349"
+      ]
+    },
+    "isaac-5": {
+      "sha256": "48efef9fce14939fe4e8380694bcf97cfbda5dcd6236443bcc4e415a418dc2d4",
+      "ids": [
+        "delivery-931138350",
+        "delivery-931138351",
+        "delivery-931138352",
+        "delivery-931138353"
+      ]
+    },
+    "isaac-6": {
+      "sha256": "8548af090aad21ed72520f2353a23cbcdaf19babbf051bc699a399122814b41a",
+      "ids": [
+        "delivery-931138354",
+        "delivery-931138355",
+        "delivery-931138356",
+        "delivery-931138357"
+      ]
+    }
+  },
+  "source_sha256": {
+    "native_carrier.py": "635fd25ae896de4036c7a33c160a9544070338ded967eda7c8069dec05ba273b",
+    "native_prompt.py": "73a6147bcdc19716ff730aaa6205dae37d8604804e37124e573635606e77999d",
+    "verify_results.py": "2f0551e1c4cd1f4b48af62275afb40b186843bf331bf7390137bee84420ef652",
+    "gazebo/capture.py": "c605f18eed7cb371ef557390d74632e62cc7a205af8d3833ee109057395f12ea",
+    "gazebo/certify.py": "acaab60fc6c96320590a46fd5adcab045996261271d299e86d16d97c1d128774",
+    "gazebo/gazebo_release.py": "14e5dd22aa92561559b509237713c6cf92aa15efeec9cf0f8ff69fa41a0fb3a1",
+    "gazebo/geometry.py": "a081a25c2f673a52491116fa213d909fcb708118999e4e30db66f4ca3ed3eb64",
+    "gazebo/native_scan.py": "86c64b1c55889ce4f43923c9a3d936b01d2313f0d52063b9cca684f323fa588a",
+    "gazebo/navigation.py": "5fa2c08b6070fea64b790a72d1c52dfa9d43f526607f43f7c47f6b554a51015f",
+    "gazebo/run_native.py": "d411726a8c7f673673ddc80f0f8e4c6efab03c8b4399625f918b1c3bda9fe886",
+    "gazebo/viewer.template": "2c7888d5254d0c7522717c3afb2015fed3a9d7306596ebf239df66168ffdd480",
+    "gazebo/world_build.py": "61711b30d5981c8e3083cf6afb14d14cb4d055f9df973983bb10b2d534479c60",
+    "isaac/audit_native.py": "773d403deecb6cb711fe3023320f21a02c9f00cac598622d813373faf003053c",
+    "isaac/make_replay.py": "14fec95a51e325855956cc8718b915148823fa68a3eaba5f9c17a2a86fb914de",
+    "isaac/replay-template.html": "475703d18d3e7f375834b101e4909f1616aadef4bd966d8c3083b9ad2b24175a",
+    "isaac/run_native.py": "98f24d53a4bc83c9117ff547ca869ce0c1d0fb3e867ac42671e48a27096094e7",
+    "isaac/verify_replay.cjs": "084e7492cf63ad9d29d42eff0d5b68a5ad8a2a5b3a6e86e35e78f51fc27a7550",
+    "policy/grid-policy-identity.json": "a3f0a89527c189fdea5ba464b598b599edbc6d329f534d3fdb47589cd97fdb74",
+    "isaac/source/geometry.py": "169e7d2ed26eccb3d8779db93053c754cf992748319dd3df1994974155cbc8ab",
+    "isaac/source/lidar.py": "14a976e7a8c97179a8f1a4bdf07d6c47869a99e676a34300b73b7273aef7104e",
+    "isaac/source/native_sensors.py": "5106c18b41b6e28035489c6560a3f1864e1b0bdb066d6e20f7bfb5f2a65b5ca2",
+    "isaac/source/navigation.py": "a972306607edc3fa25a49e4764af842d73921e2b432cdc8e9423907c303e3c05",
+    "isaac/source/physics.py": "28c73f4c41c9e7ca5b39463c4c797c4f60223482bf7e5065a1e17994d77c3ed0",
+    "isaac/source/policy.py": "23e9dd9101c5d4971a63521221e50c12f9f2932b66dd5844621086bfec0afc63",
+    "isaac/source/run_batch.py": "4f3c9c5be63bd78b25a37e6fd4fc919409bc62c86cc1bd5d235be82d916f63d7"
+  },
+  "repository_dependencies": {
+    "swarm_telepathy/delivery_env.py": "4fdc0fd0d34606d88bdf0a5fd7cde9f3e8f1cdf7ce2c4be857b767fa2f9ffed8",
+    "swarm_telepathy/delivery_map.py": "e536a5a567a14d086fd00c950e3c32fdc132e534e48900c320eb293ecba76a61",
+    "swarm_telepathy/delivery_evaluation.py": "539692c2884222f5764af1003c0c93ef14d8b56fee9c87879bf86b2149a7d260",
+    "swarm_telepathy/delivery_policy.py": "bb77430cc6c692ce6cc286c5c803c080e9a072e21eed26ab8e14793fc94aa312",
+    "swarm_telepathy/delivery_data.py": "ce9b23ae26269e5ecc964fc19c4d0f850f9dc5f161e30fc888ed0a4fcbe56bd2"
+  },
+  "native_roster_sha256": {
+    "gazebo": "36540ef056587c214ced99e59f48bb9b64ba8bdd923587e6c0845cae9db656f2",
+    "isaac": "0ccdbc9c7b3b2d58a788051eedfbbca4a129b38a2dfda44d8751346cdea82c20"
+  },
+  "grid_roster_sha256": "8572212155700dd2343702afc0f1128bc38dafbbf673fa602a6c0012a067c5b3",
+  "policy_sha256": "70627b44a260952c1b79fc103f1550686311747d5e412dbcd50cd65ff43f0fc5",
+  "reference_lock_sha256": "45160a593a1eb87941164af56cd46d3e10964c60b114b9d98b3f5d8dab00667d",
+  "original_sources": {
+    "native_carrier.py": "635fd25ae896de4036c7a33c160a9544070338ded967eda7c8069dec05ba273b",
+    "native_prompt.py": "73a6147bcdc19716ff730aaa6205dae37d8604804e37124e573635606e77999d",
+    "verify_results.py": "507c13b3026502cec97d745c6d09ad84ed89049d4def1fee3eeaf8e03e3b9945",
+    "gazebo/capture.py": "c605f18eed7cb371ef557390d74632e62cc7a205af8d3833ee109057395f12ea",
+    "gazebo/certify.py": "acaab60fc6c96320590a46fd5adcab045996261271d299e86d16d97c1d128774",
+    "gazebo/gazebo_release.py": "14e5dd22aa92561559b509237713c6cf92aa15efeec9cf0f8ff69fa41a0fb3a1",
+    "gazebo/geometry.py": "a081a25c2f673a52491116fa213d909fcb708118999e4e30db66f4ca3ed3eb64",
+    "gazebo/native_scan.py": "86c64b1c55889ce4f43923c9a3d936b01d2313f0d52063b9cca684f323fa588a",
+    "gazebo/navigation.py": "5fa2c08b6070fea64b790a72d1c52dfa9d43f526607f43f7c47f6b554a51015f",
+    "gazebo/run_native.py": "d411726a8c7f673673ddc80f0f8e4c6efab03c8b4399625f918b1c3bda9fe886",
+    "gazebo/viewer.template": "2c7888d5254d0c7522717c3afb2015fed3a9d7306596ebf239df66168ffdd480",
+    "gazebo/world_build.py": "61711b30d5981c8e3083cf6afb14d14cb4d055f9df973983bb10b2d534479c60",
+    "isaac/audit_native.py": "773d403deecb6cb711fe3023320f21a02c9f00cac598622d813373faf003053c",
+    "isaac/make_replay.py": "14fec95a51e325855956cc8718b915148823fa68a3eaba5f9c17a2a86fb914de",
+    "isaac/replay-template.html": "475703d18d3e7f375834b101e4909f1616aadef4bd966d8c3083b9ad2b24175a",
+    "isaac/run_native.py": "c3ce768ab8d1bb307eec42e84f00aca04b79dffe74a58534fd968d9719474888",
+    "isaac/verify_replay.cjs": "084e7492cf63ad9d29d42eff0d5b68a5ad8a2a5b3a6e86e35e78f51fc27a7550",
+    "policy/grid-policy-identity.json": "a3f0a89527c189fdea5ba464b598b599edbc6d329f534d3fdb47589cd97fdb74",
+    "isaac/source/geometry.py": "169e7d2ed26eccb3d8779db93053c754cf992748319dd3df1994974155cbc8ab",
+    "isaac/source/lidar.py": "14a976e7a8c97179a8f1a4bdf07d6c47869a99e676a34300b73b7273aef7104e",
+    "isaac/source/native_sensors.py": "5106c18b41b6e28035489c6560a3f1864e1b0bdb066d6e20f7bfb5f2a65b5ca2",
+    "isaac/source/navigation.py": "a972306607edc3fa25a49e4764af842d73921e2b432cdc8e9423907c303e3c05",
+    "isaac/source/physics.py": "28c73f4c41c9e7ca5b39463c4c797c4f60223482bf7e5065a1e17994d77c3ed0",
+    "isaac/source/policy.py": "23e9dd9101c5d4971a63521221e50c12f9f2932b66dd5844621086bfec0afc63",
+    "isaac/source/run_batch.py": "4f3c9c5be63bd78b25a37e6fd4fc919409bc62c86cc1bd5d235be82d916f63d7"
+  },
+  "endpoint": "Learned-team mission with native pickup lift >0.15 m, verified joint removal at the authorized receiver before deadline, payload within 0.13 m horizontally, and verified settlement by the original deadline. Record release-only separately when different.",
+  "policy": "Original Qwen3-4B-Instruct-2507 with zero task adapters on all roles; no optimization.",
+  "sampling": "24 different cases per engine, 48 globally distinct. Purpose-specific deterministic seed prefix derived from the frozen confirmation results hash, first geometry and radio-disjoint candidate per seed. Unchanged generation difficulty, start states, targets, deadlines, fixture distributions and four-scene grouping. Retain all scheduled cases and publish missing infrastructure separately.",
+  "exclusions": {
+    "historical_inventory_sha256": "20720d8f1ee119a3fdbe9bfba1854f52cc8cbfd4e131e69c97053ec62bd61350",
+    "prior_plan_sha256": "2458947ca7b3cfde6596b9a0b48b020cb22d3771be613680bf6fc8d3e4fdcbc2",
+    "protected_native_sha256": "903a7e41e10fa3c103e6beb5eb6baf9fdf7873051b045e3d0550fd9c2af32385",
+    "excluded_geometry_footprints": 76950,
+    "excluded_native_footprints": 1414,
+    "excluded_seeds": 38475,
+    "excluded_radio_prompts": 2351
+  },
+  "allocator_sha256": "1b66e798dcc02b98abbcc6c5af11487d15a51d675d838dc3caa1f717124fd11b",
+  "paired_protocol_sha256": "3b483c7477894f17cd51dcff9ff3a68f2b497de7cb984c14ad9ab7dd23d563e9",
+  "comparison": "Same held-out rosters, grouping, worlds, starts, targets, deadlines, prompt bridge, route menus, inference and physical scorer as the frozen C-F0-s3 run. Count all 24 cases in each environment. Baseline evaluated after C-F0-s3 results were known."
+}

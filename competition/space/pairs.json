@@ -1,0 +1,1284 @@
+{
+  "counts": {
+    "grid": {
+      "original": 6,
+      "trained": 23,
+      "denominator": 24,
+      "trained_only": 18,
+      "original_only": 1,
+      "both": 5,
+      "neither": 0,
+      "original_dispatches": {
+        "JADE": 24
+      },
+      "gain_pp": 70.833
+    },
+    "gazebo": {
+      "original": 7,
+      "trained": 24,
+      "denominator": 24,
+      "trained_only": 17,
+      "original_only": 0,
+      "both": 7,
+      "neither": 0,
+      "original_dispatches": {
+        "JADE": 23,
+        "IVORY": 1
+      },
+      "gain_pp": 70.833
+    },
+    "isaac": {
+      "original": 6,
+      "trained": 23,
+      "denominator": 24,
+      "trained_only": 17,
+      "original_only": 0,
+      "both": 6,
+      "neither": 1,
+      "original_dispatches": {
+        "JADE": 24
+      },
+      "gain_pp": 70.833
+    },
+    "total": {
+      "original": 19,
+      "trained": 70,
+      "denominator": 72,
+      "trained_only": 52,
+      "original_only": 1,
+      "both": 18,
+      "neither": 1,
+      "original_dispatches": {
+        "JADE": 71,
+        "IVORY": 1
+      },
+      "gain_pp": 70.833
+    }
+  },
+  "missions": [
+    {
+      "case_id": "delivery-155401",
+      "engine": "grid",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155401.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/delivery-155401.html"
+      }
+    },
+    {
+      "case_id": "delivery-155402",
+      "engine": "grid",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 668,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155402.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/delivery-155402.html"
+      }
+    },
+    {
+      "case_id": "delivery-155403",
+      "engine": "grid",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 476,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/delivery-155403.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/delivery-155403.html"
+      }
+    },
+    {
+      "case_id": "delivery-155404",
+      "engine": "grid",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155404.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/delivery-155404.html"
+      }
+    },
+    {
+      "case_id": "delivery-155405",
+      "engine": "grid",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155405.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/delivery-155405.html"
+      }
+    },
+    {
+      "case_id": "delivery-155406",
+      "engine": "grid",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/delivery-155406.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/delivery-155406.html"
+      }
+    },
+    {
+      "case_id": "delivery-155407",
+      "engine": "grid",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155407.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/delivery-155407.html"
+      }
+    },
+    {
+      "case_id": "delivery-155408",
+      "engine": "grid",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155408.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/delivery-155408.html"
+      }
+    },
+    {
+      "case_id": "delivery-155409",
+      "engine": "grid",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/delivery-155409.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/delivery-155409.html"
+      }
+    },
+    {
+      "case_id": "delivery-155410",
+      "engine": "grid",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 604,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155410.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/delivery-155410.html"
+      }
+    },
+    {
+      "case_id": "delivery-155411",
+      "engine": "grid",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155411.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/delivery-155411.html"
+      }
+    },
+    {
+      "case_id": "delivery-155412",
+      "engine": "grid",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 636,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155412.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/delivery-155412.html"
+      }
+    },
+    {
+      "case_id": "delivery-155413",
+      "engine": "grid",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155413.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/delivery-155413.html"
+      }
+    },
+    {
+      "case_id": "delivery-155414",
+      "engine": "grid",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 444,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155414.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/delivery-155414.html"
+      }
+    },
+    {
+      "case_id": "delivery-155415",
+      "engine": "grid",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 636,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155415.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/delivery-155415.html"
+      }
+    },
+    {
+      "case_id": "delivery-155416",
+      "engine": "grid",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/delivery-155416.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": false,
+        "file": "replays/trained/delivery-155416.html"
+      }
+    },
+    {
+      "case_id": "delivery-155417",
+      "engine": "grid",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 476,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155417.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/delivery-155417.html"
+      }
+    },
+    {
+      "case_id": "delivery-155418",
+      "engine": "grid",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155418.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/delivery-155418.html"
+      }
+    },
+    {
+      "case_id": "delivery-155419",
+      "engine": "grid",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/delivery-155419.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/delivery-155419.html"
+      }
+    },
+    {
+      "case_id": "delivery-155420",
+      "engine": "grid",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 636,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155420.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/delivery-155420.html"
+      }
+    },
+    {
+      "case_id": "delivery-155421",
+      "engine": "grid",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 828,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155421.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/delivery-155421.html"
+      }
+    },
+    {
+      "case_id": "delivery-155422",
+      "engine": "grid",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 476,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/delivery-155422.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/delivery-155422.html"
+      }
+    },
+    {
+      "case_id": "delivery-155423",
+      "engine": "grid",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 700,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155423.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/delivery-155423.html"
+      }
+    },
+    {
+      "case_id": "delivery-155424",
+      "engine": "grid",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 636,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/delivery-155424.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/delivery-155424.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627110",
+      "engine": "gazebo",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 604,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627110.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627110.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627111",
+      "engine": "gazebo",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627111.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627111.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627112",
+      "engine": "gazebo",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 604,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/gazebo-delivery-741627112.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627112.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627113",
+      "engine": "gazebo",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627113.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627113.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627114",
+      "engine": "gazebo",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 636,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627114.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627114.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627115",
+      "engine": "gazebo",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 444,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/gazebo-delivery-741627115.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627115.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627116",
+      "engine": "gazebo",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627116.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627116.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627117",
+      "engine": "gazebo",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 476,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627117.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627117.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627118",
+      "engine": "gazebo",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 796,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/gazebo-delivery-741627118.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627118.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627119",
+      "engine": "gazebo",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 636,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627119.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627119.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627120",
+      "engine": "gazebo",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 604,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627120.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627120.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627121",
+      "engine": "gazebo",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627121.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627121.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627122",
+      "engine": "gazebo",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627122.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627122.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627123",
+      "engine": "gazebo",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 444,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627123.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627123.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627124",
+      "engine": "gazebo",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 476,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627124.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627124.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627125",
+      "engine": "gazebo",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 604,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/gazebo-delivery-741627125.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627125.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627126",
+      "engine": "gazebo",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 668,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627126.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627126.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627127",
+      "engine": "gazebo",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627127.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627127.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627128",
+      "engine": "gazebo",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 444,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/gazebo-delivery-741627128.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627128.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627129",
+      "engine": "gazebo",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 476,
+      "original": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/original/gazebo-delivery-741627129.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627129.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627130",
+      "engine": "gazebo",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627130.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627130.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627131",
+      "engine": "gazebo",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/gazebo-delivery-741627131.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627131.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627132",
+      "engine": "gazebo",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 732,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627132.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627132.html"
+      }
+    },
+    {
+      "case_id": "delivery-741627133",
+      "engine": "gazebo",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/gazebo-delivery-741627133.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/gazebo-delivery-741627133.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138334",
+      "engine": "isaac",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 700,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138334.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138334.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138335",
+      "engine": "isaac",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138335.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138335.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138336",
+      "engine": "isaac",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/isaac-delivery-931138336.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138336.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138337",
+      "engine": "isaac",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138337.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138337.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138338",
+      "engine": "isaac",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 444,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138338.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138338.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138339",
+      "engine": "isaac",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/isaac-delivery-931138339.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138339.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138340",
+      "engine": "isaac",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 476,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138340.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138340.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138341",
+      "engine": "isaac",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 796,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138341.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138341.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138342",
+      "engine": "isaac",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/isaac-delivery-931138342.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138342.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138343",
+      "engine": "isaac",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138343.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138343.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138344",
+      "engine": "isaac",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138344.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138344.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138345",
+      "engine": "isaac",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 668,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138345.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/trained/isaac-delivery-931138345.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138346",
+      "engine": "isaac",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 764,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138346.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138346.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138347",
+      "engine": "isaac",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138347.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138347.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138348",
+      "engine": "isaac",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 540,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138348.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138348.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138349",
+      "engine": "isaac",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 476,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/isaac-delivery-931138349.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138349.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138350",
+      "engine": "isaac",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138350.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138350.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138351",
+      "engine": "isaac",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 732,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138351.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138351.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138352",
+      "engine": "isaac",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/isaac-delivery-931138352.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138352.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138353",
+      "engine": "isaac",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138353.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138353.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138354",
+      "engine": "isaac",
+      "dock": "COBALT",
+      "gate": "CLOSED",
+      "deadline": 508,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138354.html"
+      },
+      "trained": {
+        "dispatch": "COBALT",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138354.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138355",
+      "engine": "isaac",
+      "dock": "JADE",
+      "gate": "OPEN",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/original/isaac-delivery-931138355.html"
+      },
+      "trained": {
+        "dispatch": "JADE",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138355.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138356",
+      "engine": "isaac",
+      "dock": "IVORY",
+      "gate": "CLOSED",
+      "deadline": 572,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138356.html"
+      },
+      "trained": {
+        "dispatch": "IVORY",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138356.html"
+      }
+    },
+    {
+      "case_id": "delivery-931138357",
+      "engine": "isaac",
+      "dock": "AMBER",
+      "gate": "OPEN",
+      "deadline": 476,
+      "original": {
+        "dispatch": "JADE",
+        "delivered": false,
+        "file": "replays/original/isaac-delivery-931138357.html"
+      },
+      "trained": {
+        "dispatch": "AMBER",
+        "delivered": true,
+        "file": "replays/trained/isaac-delivery-931138357.html"
+      }
+    }
+  ]
+}

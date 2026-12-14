@@ -1,0 +1,8 @@
+rewards:
+  - source: whitecircle
+    name: radio_grounding
+    environment_id: "REPLACE_WITH_YOUR_ENVIRONMENT_ID"
+    policies: ["REPLACE_WITH_YOUR_POLICY_ID"]
+    on_error: invalid
+    max_concurrency: 2
+    weight: 1.0

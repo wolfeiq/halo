@@ -48,7 +48,7 @@ finetune:
   dataset_code: swarm_telepathy/delivery_dagger_data.py
   generated_with: []
   eval_command: python competition/verify_swarm.py
-  eval_data: swarm_telepathy/results/native-development-f01273d7
+  eval_data: https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data/tree/main/evaluation
   post: https://x.com/the13olympian/status/2132383112630046743?s=46
 partner:
   used: Modal H200 training and comparisons. Lovable project website. OpenRouter for associated radio generation and evaluation including OpenAI GPT-OSS. White Circle Halo training. No separate reward API
@@ -79,3 +79,8 @@ extra:
   native_counts: 13/48 to 47/48
   gain: 70.8 percentage points
   replays: '144'
+  gazebo_eval: https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data/blob/main/evaluation/gazebo.jsonl
+  isaac_eval: https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data/blob/main/evaluation/isaac.jsonl
+  grid_and_native_pairs: swarm_telepathy/results/native-development-f01273d7/blind-original-qwen/comparison.json
+  hub_model_revision: 687bf6caeb4bd6975eb35a3b611d7f7a7b7e3b48
+  hub_dataset_revision: 4013471bc475c37a5cdedb7f8d5f8503468d6e55

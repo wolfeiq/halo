@@ -27,4 +27,4 @@ Run `python competition/verify_swarm.py` from the root to recompute the comparis
 
 - Rules read and accepted by: @wolfeiq, 2026-12-05
 
-[Adapter](https://huggingface.co/wolfeiq/swarm-telepathy-cf0s3) · [Data](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data) · [X post](https://x.com/the13olympian/status/2132383112630046743?s=46)
+[Adapter](https://huggingface.co/wolfeiq/swarm-telepathy-cf0s3) · [Data](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data) · [Gazebo test](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data/blob/main/evaluation/gazebo.jsonl) · [Isaac Sim test](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data/blob/main/evaluation/isaac.jsonl) · [X post](https://x.com/the13olympian/status/2132383112630046743?s=46)

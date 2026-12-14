@@ -96,4 +96,4 @@ We used [White Circle Halo](https://github.com/whitecircle/halo) for supervised 
 
 For the related Collapse stress test, OpenRouter handled radio generation, independent checks and hosted baselines, including OpenAI GPT-OSS 120B. The cumulative hosted spend was $9.14. These separate evaluations did not train C-F0-s3. White Circle Halo provided our training framework. We have no verified separate White Circle reward API run.
 
-[Adapter](https://huggingface.co/wolfeiq/swarm-telepathy-cf0s3) · [Data](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data) · [X post](https://x.com/the13olympian/status/2132383112630046743?s=46)
+[Adapter](https://huggingface.co/wolfeiq/swarm-telepathy-cf0s3) · [Data](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data) · [Gazebo test](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data/blob/main/evaluation/gazebo.jsonl) · [Isaac Sim test](https://huggingface.co/datasets/wolfeiq/swarm-telepathy-data/blob/main/evaluation/isaac.jsonl) · [X post](https://x.com/the13olympian/status/2132383112630046743?s=46)
